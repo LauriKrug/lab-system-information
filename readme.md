@@ -1,0 +1,8 @@
+Estruturar um bom readme
+*****************************
+Passos para realizar commits e salvar versoes e enviar docs atualizados para o repositorio do github:
+
+git status // para verificar os status de arquivos
+git add . // para adcionar todos os arquivos modificados
+git commit -m "mensagem aqui dentro" // criar o commit
+git push origin master // enviar para o repositorio remoto
